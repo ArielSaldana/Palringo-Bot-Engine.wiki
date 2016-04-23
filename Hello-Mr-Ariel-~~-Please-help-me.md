@@ -12,7 +12,7 @@ Program.cs
 Int32 port = 12345;
 
 settings.json
-"email": "***",
-"pass": "***"
+"email": ">>>>",
+"pass": ">>>>>"
 
 It did not remove the error please help
